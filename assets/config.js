@@ -1,12 +1,9 @@
-/* EDIT ME. Fill in your details, then refresh. Empty fields show as placeholders. */
+/* EDIT ME. Fill in your details, then refresh. Empty contacts are hidden. */
 window.SITE = {
-  email: "",          // "you@domain.com"
-  linkedin: "",       // full https:// URL
-  instagram: "",      // full https:// URL
-  whatsapp: "",       // digits with country code, e.g. 62812xxxxxxx
-  cv: "assets/CV-Antonius-Krismada-Wahyuanta.pdf",             // e.g. "assets/cv-mada.pdf"
-  portrait: "",       // e.g. "assets/portrait.png" (transparent PNG, about 900x1100)
-  images: {           // per project, first image is the cover
-    // "dialiva": ["assets/dialiva-1.webp", "assets/dialiva-2.webp"],
-  }
+  email: "antoniuskrismada@gmail.com",
+  whatsapp: "6285713163144",                          // digits with country code
+  instagram: "https://www.instagram.com/krismada13",  // full https:// URL
+  linkedin: "",                                       // full https:// URL, hidden while empty
+  cv: "assets/work/CV-Antonius-Krismada-Wahyuanta.pdf",
+  portrait: ""                                        // e.g. "assets/portrait.webp" (about 900x1100), hidden while empty
 };
