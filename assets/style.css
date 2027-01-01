@@ -168,7 +168,7 @@ section{padding-block:56px}.hero{padding-block:28px 0}.case{padding-block:16px 0
 mark{background:#ffe48a;color:var(--ink);font-weight:600;padding:1px 5px;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .jobs li{transition:background .2s}.jobs li:hover{background:var(--soft)}
 .about{background:#fff0bd}.about .facts div{border-color:#dcc67c}.about dt{color:#5d5330}
-.traits{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;max-width:420px}
+.traits{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
 .traits li{background:var(--ink);color:#fff;border-radius:10px;padding:9px 15px;font-weight:500}
 .traits li:nth-child(2){background:var(--blue)}.traits li:nth-child(3){background:var(--coral);color:var(--ink)}.traits li:nth-child(4){background:var(--sun);color:var(--ink)}.traits li:nth-child(5){background:#fff;color:var(--ink)}
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
